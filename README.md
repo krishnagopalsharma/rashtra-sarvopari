@@ -113,6 +113,9 @@ Rashtra Sarvopari was built to solve this gap.
 - [ ] NGO or government partnership for sustainability
 
 ---
+### 🤝 Feedback & Collaboration
+Built as a 1st-year solo learning & civic-tech prototype. Open to feedback and collaboration on **content moderation**, **storage optimization**, and **frontend UX**.
+
 
 ## 🙋‍♂️ Developer
 
