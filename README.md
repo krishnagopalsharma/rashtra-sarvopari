@@ -16,10 +16,16 @@
 
 > ⚠️ **Current Status: Paused** — Core UI is complete. Further development paused due to resource constraints (backend storage, moderation system) and legal considerations around user-generated content about public representatives.
 
-![Rashtra Sarvopari Preview](assets/Screenshot%202026-12-17%20220300.png)
-![Rashtra Sarvopari Preview](assets/Screenshot%202026-12-17%20220335.png)
-![Rashtra Sarvopari Preview](assets/Screenshot%202026-12-17%20220346.png)
-![Rashtra Sarvopari Preview](assets/Screenshot%202026-12-17%20220400.png)
+<table>
+  <tr>
+    <td><img src="assets/Screenshot%202026-12-17%20220300.png" alt="Preview 1" width="100%" /></td>
+    <td><img src="assets/Screenshot%202026-12-17%20220335.png" alt="Preview 2" width="100%" /></td>
+  </tr>
+  <tr>
+    <td><img src="assets/Screenshot%202026-12-17%20220346.png" alt="Preview 3" width="100%" /></td>
+    <td><img src="assets/Screenshot%202026-12-17%20220400.png" alt="Preview 4" width="100%" /></td>
+  </tr>
+</table>
 ---
 
 ## 🌐 Live Demo
