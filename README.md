@@ -15,7 +15,10 @@
 **Rashtra Sarvopari** is a civic dashboard prototype built for citizens of **Govardhan Tehsil, Mathura District, Uttar Pradesh** to report and track local issues like roads, water, electricity, and sanitation.
 
 > ⚠️ **Current Status: Paused** — Core UI is complete. Further development paused due to resource constraints (backend storage, moderation system) and legal considerations around user-generated content about public representatives.
-
+![Rashtra Sarvopari Preview](assets/Screenshot2026-12-17220300.png)
+![Rashtra Sarvopari Preview](assets/Screenshot2026-12-17220335.png)
+![Rashtra Sarvopari Preview](assets/Screenshot2026-12-17220346.png)
+![Rashtra Sarvopari Preview](assets/Screenshot2026-12-17220400.png)
 ---
 
 ## 🌐 Live Demo
@@ -47,6 +50,15 @@
 | Hosting | Netlify (auto-deploy from GitHub) |
 | AI Assisted | OpenAI Codex |
 
+
+
+## 🚀 Run Locally
+1. Clone the repository:
+   git clone https://github.com/krishnagopalsharma/rashtra-sarvopari.git
+2. Install dependencies:
+   npm install
+3. Start locally with Netlify CLI:
+   netlify dev
 ---
 
 ## 📁 Project Structure
